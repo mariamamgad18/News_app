@@ -1,0 +1,19 @@
+{
+  "goodMorning": "صباح الخير، إليك بعض الأخبار",
+  "general": "عام",
+  "business": "أعمال",
+  "sports": "رياضة",
+  "technology": "تكنولوجيا",
+  "entertainment": "ترفيه",
+  "health": "صحة",
+  "science": "علوم",
+  "viewAll": "عرض الكل",
+  "newsApp": "تطبيق الأخبار",
+  "goToHome": "اذهب إلى الصفحة الرئيسية",
+  "theme": "السمة",
+  "language": "اللغة",
+  "dark": "داكن",
+  "light": "فاتح",
+  "english": "الإنجليزية",
+  "arabic": "العربية"
+}
